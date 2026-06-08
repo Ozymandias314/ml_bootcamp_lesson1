@@ -36,11 +36,10 @@ pip install -r requirements.txt
 jupyter notebook        # or open the notebooks in VS Code / Colab
 ```
 
-> **Before sharing:** replace `Ozymandias314` with your GitHub handle in
-> this README and in the `GITHUB_USER = ...` line at the top of each notebook's
-> data-loading cell. The data also lives in `data/`, so the notebooks run fully
-> offline from a local clone even before you do that — the GitHub URL is only a
-> fallback (e.g. on Colab).
+> **Note:** the data ships in `data/`, so the notebooks run fully offline from a
+> local clone. The `raw.githubusercontent.com/Ozymandias314/...` URL in each
+> notebook's data-loading cell (and the `GITHUB_USER` variable) is only a
+> fallback used when no local copy is found, e.g. on Colab.
 
 ## Using a coding agent
 
