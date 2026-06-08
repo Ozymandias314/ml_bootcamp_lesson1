@@ -15,8 +15,8 @@ This repo is a teaching lesson. A coding agent (Codex CLI or Claude Code) is use
   `# Agent demo A/B` cells are where you add work; the task spec is in the
   markdown cell directly above each.
 - `notebooks/02_nli_exercise.ipynb`, `notebooks/03_sentiment_analysis_wine.ipynb` — exercises.
-- `data/{beer,nli,wine}/` — datasets ship with the repo; notebooks load them via
-  local relative paths first and only fall back to a GitHub raw URL.
+- `data/{beer,nli,wine}/` — datasets ship with the repo; the notebooks download
+  them at runtime via `wget` from the repo's raw URLs.
 
 ## Conventions (important)
 
