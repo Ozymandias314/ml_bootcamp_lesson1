@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# downloaded-to-cwd data fallbacks (the canonical copies live in data/)
+/overall_*.p
+/train.txt
+/valid.txt
+/test.txt
