@@ -32,8 +32,10 @@ For local runs: `pip install -r requirements.txt`.
 
 The NLI and wine notebooks are exercises that reuse the same workflow.
 
-For the agent sections, launch `claude` or `codex` from the repo root so the agent
-can read [`AGENTS.md`](AGENTS.md). See that file for conventions.
+For the agent demos: once the manual part is done, download the notebook and drop
+it into a desktop agent session (e.g. the Claude or ChatGPT desktop app), then
+paste the prompts from the notebook — first Part A, then Part B. The agent runs
+the code and the plots come back as artifacts in the app.
 
 ## Data
 
