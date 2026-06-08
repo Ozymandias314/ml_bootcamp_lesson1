@@ -27,7 +27,7 @@ The **NLI** and **wine** notebooks are exercises that reuse the same workflow.
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/ml_bootcamp_lesson1.git
+git clone https://github.com/Ozymandias314/ml_bootcamp_lesson1.git
 cd ml_bootcamp_lesson1
 
 python -m venv .venv && source .venv/bin/activate    # or conda
@@ -36,7 +36,7 @@ pip install -r requirements.txt
 jupyter notebook        # or open the notebooks in VS Code / Colab
 ```
 
-> **Before sharing:** replace `YOUR_GITHUB_USERNAME` with your GitHub handle in
+> **Before sharing:** replace `Ozymandias314` with your GitHub handle in
 > this README and in the `GITHUB_USER = ...` line at the top of each notebook's
 > data-loading cell. The data also lives in `data/`, so the notebooks run fully
 > offline from a local clone even before you do that — the GitHub URL is only a
